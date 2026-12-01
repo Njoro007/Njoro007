@@ -43,7 +43,7 @@ I'm doing a **Master of Information Technology (Software Development)** at **Que
 
 ## 🔭 Currently into
 
-AI 🤖 · Cloud ☁️ · FinTech 💳 · Application modernisation · Open source. The long-term plan is senior software engineer, or maybe founding something of my own.
+AI 🤖 · Cloud ☁️ · FinTech 💳 · Software Engineer · Open source. The long-term plan is senior software engineer, or maybe founding something of my own.
 
 ## 🚵 Off the keyboard
 
